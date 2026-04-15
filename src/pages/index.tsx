@@ -1,3 +1,7 @@
+import Exercicio01 from "./exercicio-1";
+import Link from 'next/link';
+
+
 //  Cada item abaixo deverá ser criado numa página separada dentro da pasta "pages"
 const exercises = [
   {
@@ -40,6 +44,12 @@ const exercises = [
 export default function Home() {
 
   return (
-    <></>
+    <>
+      {exercises.map(exercicio => {
+        return(
+          <Link href={`exercicio-${exercicio.id}`}><p>{exercicio.title}</p></Link>
+        )
+      })}
+    </>
   );
 }
