@@ -13,7 +13,7 @@ export default function Exercicio01() {
     return (
         <>
             <div className="w-full h-screen flex flex-col items-center justify-center">
-                <h1 className="mb-8">Salvo: {historico.length > 0 ? historico[historico.length - 1]: ' O historico está vazio'}</h1>
+                <h1 className="mb-8">Salvo: {historico.length > 0 ? historico.join(', '): ' O historico está vazio'}</h1>
                 <h1 className="mb-8">Atualizado: {`${count}`}</h1>
                 <button className="" onClick={() => setCount(count + 1)}>+1</button>
                 <button className="" onClick={() => setCount(count - 1)}>-1</button>
