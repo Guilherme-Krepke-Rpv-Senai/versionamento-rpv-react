@@ -41,6 +41,10 @@ const exercises = [
   }
 ];
 
+// Renderizar cada exercício como um card ( com link ) para a página na qual vocês irão desenvolver
+// Sugestão de card 
+// p-8 flex rounded-md border border-zinc-300
+
 export default function Home() {
 
   return (
